@@ -25,17 +25,19 @@ I make the case that there is in fact a real limit of what we can understand
 about AI, that mathematics has been in this scenario before, and that current
 interpretability research already works as though it knows this. To argue this,
 we first must develop the ideas of Leibniz, Kant, and Hegel, only on the most
-perfunctory levels to allow us to use their ideas to our means.
+perfunctory levels to allow us to use their ideas to our means. As a secondary
+objective, I hope to draw out my personal mind map of how we got to this very
+particular moment in research and science.
 
 To be clear, I am not an interpretability researcher, philosopher or
-mathematician. I've just read the arXiv articles. Further, I will soon have an
-undergrad degree in mathematics, and I just like to read. I have tried to make
-this article accessible to the philosopher who does not know math, the
-mathematician who does not know how to program, and the programmer who does not
-know philosophy, or any of the 3 choose 2 combinations of the above. As such,
-some of the ideas presented below are caricatures. For the interested reader,
-I have maintained a mostly complete bibliography which includes writings whose
-ideas did not quite make the cut, but which influenced my thinking nonetheless.
+mathematician; I've just read the arXiv articles. I have tried to make this
+article accessible to the philosopher who does not know math, the mathematician
+who does not know how to program, and the programmer who does not read
+philosophy, or any combination of the above. As such, some of the ideas
+presented below are caricatures. For the interested reader, I have maintained
+a mostly complete annotated bibliography which includes both the sources
+directly involved as well as writings whose ideas did not quite make the cut,
+but which influenced my thinking nonetheless.
 
 
 ## A Pedigree
@@ -57,43 +59,50 @@ named "Leibnizian-Wolffian philosophy", a label coined against his will.
 Roughly, this is the beginning of German rationalism, which was dominant in
 German academia until Immanuel Kant's *Critique of Pure Reason*.
 
-Kant, by responding to Wolff's dogmatism, forms the position he holds, which,
-for practical purposes, we mostly omit. What we extract from Kant is the upper
-bounds he places on what reason alone can know, and some of the mechanisms
-behind those bounds. He claims that reason can know appearances, but not
-things-in-themselves. Kant phrases this as a "Copernican Turn": he claims that
-instead of our cognition conforming to objects in reality, objects conform to
-our cognition. The distinction is between "phenomena", which are things as they
+We extract from Kant the upper bounds he places on what reason alone can know.
+For Kant, reason can know the appearances of things, but never the
+thing-in-itself. As such, instead of our cognition conforming to objects in
+reality, objects conform to our cognition, a realization Kant named
+a "Copernican Turn" !!!For Nicholas Copernicus, of course, who formulated the
+heliocentric model of the solar system!!!. What we can perceive and what is is
+the distinction is the distinction between "phenomena", which are things as they
 appear to us in space and time, and "noumena", which are things as they are in
 themselves apart from our faculties. We can think about noumena, but we cannot
-know noumena. This is a hard line which we may never cross. We do not interact
-with the world as a raw data stream but rather process it through the forms of
-intuition (space and time) and the concepts of the understanding (causality,
-among others). What we get back after interpreting reality through these is
-appearance, that is to say, reality is partially our own prescription.
-Critically, the argument is not that we should abandon the ambitions of science,
-say, a systematic understanding of the natural world, but that we must
-understand that this system is not something that can be held in hand. Another
-concept which we should make clear now is that Kant considered reason as being
-the object which critiques itself: reason, to him, is defendant, plaintiff and
-judge. Reason must play all three roles because reason can overreach when we
-apply it beyond where experience can check it. This is all very complex, and
-some gaps in understanding are to be expected. Let us forge on in full
-confidence, believing that as the argument develops, a more cohesive
-understanding will form.
+know noumena. This is a hard line which we may never cross. We cannot interact
+with our lives as a raw stream stream of data but rather process it through the
+forms of intuition (space and time) and the concepts of the understanding
+(causality, among others). What we get back after interpreting reality through
+these is appearance, that is to say that reality is partially our own
+prescription. He does not argue that we should abandon the ambitions of science
+like a systematized understanding of nature, but that we must understand that
+this system is not something that can be manifested and held in hand with
+finality. 
+
+>   Authors note: I'm not sure I actually need the next sentence. The original
+>   argument was that sparse autoencoders represent an approach where the neural
+>   network serves a similar tripartite role to reason. I currently think that
+>   SAE's represent the copernican turn much more closely, then Towards
+>   monosemanticity get closer to a hegalian sublation.
+
+>   Another concept which we should make clear now is that Kant considered
+>   reason as being the object which critiques itself: reason, to him, is
+>   defendant, plaintiff and judge. Reason must play all three roles because
+>   reason can overreach when we apply it beyond where experience can check it. 
 
 Some years later Georg Wilhelm Friedrich Hegel publishes a lot of famously
-uninterpretable texts in large part responding to Kant. We omit most of Hegel's
-ideas here as well, but pause to extract the immanent method. We vulgarize the
-method slightly: immanent method is the process of evaluating an object (a text,
-a rhetorical position, a society, a people, etc.) on its own terms, by its own
-definitions, and finding contradictions within it. This contradiction, at least
-for Hegel, is productive: through contradiction the object undergoes
-*Aufhebung*. The verb *aufheben* in ordinary German means simultaneously to
-abolish, to preserve, and to lift up. English translators settled on "sublate".
-Many words have been written on it. Although presented chronologically, no
-approach entirely deprecates the last, and depending on who you are talking to,
-maybe not at all.
+uninterpretable texts in large part responding to Kant. We pause to extract from
+him the immanent method, and vulgarize the method slightly. The immanent method
+is the process of evaluating an object (a text, a rhetorical position,
+a society, a people, etc.) on its own terms, by its own definitions, and finding
+contradictions within it. For Hegel, the contradiction is productive. Through
+contradiction the object undergoes *Aufhebung*. The verb *aufheben* is one of
+those fun self-contradictory German words which means to
+abolish/preserve/overcome/lift up, English translators settled on "sublate".
+Many words have been written on it. 
+
+
+Although presented chronologically, no approach entirely deprecates the last,
+and depending on who you are talking to, maybe not at all.
 
 ## A Disappointment
 
@@ -132,28 +141,25 @@ theorems, which showed that no such set of axioms could be both consistent and
 complete: a theory strong enough to express arithmetic cannot prove (or
 disprove) every statement that can be stated in its own terms, and cannot prove
 that it is itself not self-contradictory. On a basic level this result made
-clear what I've termed Leibnizian Disappointment: there was no calculus with
-which all things could be described, at least not one whose statements a finite
-procedure could check. The mechanical route to all truth, as it were, was not
-achievable.
+clear a Leibnizian Disappointment, there was no calculus with which all things
+could be described, at least not one whose statements a finite procedure could
+check. The mechanical route to all truth, as it were, was not achievable.
 
-Still, mathematics persisted. The mathematician did not throw up his hands and
-proclaim that no truth could ever be asserted. After all, the accomplishments of
-the last centuries remained standing. Even before Gödel's results, naive set
-theory evolved into Zermelo-Fraenkel set theory in response to Russell's
-paradox, sublating the inconsistencies of the set of all sets not containing
-themselves into its axioms. What changed was not the process of mathematics but
-perhaps its esprit de corps. The process of mathematics, of making choices,
-exploring their consequences, and revising them again, did not change, but the
-expectation that one day we would find a perfect set of choices, one so natural
-and clear that it would hardly even constitute a choice, stopped being the
-organizing goal of the field. With this new understanding, a research program
-can be evaluated intrinsically. The contradictions within it arise and are
-eventually sublated back into it. In modern mathematics, we admit alternative
-foundations to build on, such as category theory and HoTT. Plurality is now far
-from a crisis.
-
-
+Still, mathematics persisted. The mathematicians did not throw up their hands
+and proclaim that no truth could ever be asserted. After all, the
+accomplishments of the last centuries remained standing. Even before Gödel's
+results, naive set theory evolved into Zermelo-Fraenkel set theory in response
+to Russell's paradox, sublating the inconsistencies of the set of all sets not
+containing themselves into its axioms. What changed was not the process of
+mathematics but perhaps its esprit de corps. The process of mathematics, of
+making choices, exploring their consequences, and revising them again, did not
+change, but the expectation that one day we would find a perfect set of choices,
+one so natural and clear that it would hardly even constitute a choice, stopped
+being the organizing goal of the field. With this new understanding, a research
+program can be evaluated intrinsically. The contradictions within it arise and
+are eventually sublated back into it. In modern mathematics, we admit
+alternative foundations to build on, such as category theory and HoTT. Plurality
+is now far from a crisis.
 
 This narrative of mathematics began with a Leibnizian ideal. Gödel presented
 a Kantian crisis to this ideal, wherein reason (an axiom system) working with
@@ -168,7 +174,7 @@ concept in mathematics, it's that while theorem proving is important and
 accounts for a great deal of the work that mathematicians do (or at this rate,
 did) it's still only one part of the process. Choosing problems and the
 definitions which describe them is what prompts understanding.!!!As the great
-Bernhard Reimann put it: "If only I had the theorems! Then I should find the
+Bernhard Riemann put it: "If only I had the theorems! Then I should find the
 proofs easily enough"!!! 
 
 
@@ -294,7 +300,206 @@ always. The nature of the work that programmers engage in essentially allows
 them to maintain a basically Leibnizian self-identity, and for most computer
 programs, this is not an incorrect approach. Note, *most* computer programs.
 
+## A Digression
+
+I mentioned Norbert Wiener earlier as a founding member of cybernetics. Norbert
+Wiener's ideas on how the thinking machine could emerge came from wartime
+anti-aircraft prediction, reasoning that a sort of intelligence came from
+a system which would correct its behavior from its observations, that is,
+feedback loops. This view could be traced to the publication of "Behavior,
+Purpose and Teleology" in 1943. The neuroscientist Warren McCulloch and logician
+Walter Pitts would publish "A Logical Calculus of the Ideas Immanent in Nervous
+Activity" that same year. Although not the first description of what could be
+considered a neural network, it was the first *recognizable* form of it. It was
+also as far as I can tell the first time the neural network was suggested as
+a true model of a sort of intelligence. Pitts would then go on to work under
+Wiener at MIT, where the ideas of the neural network from McCulloch and Pitts
+and the feedback-purpose of Wiener would converge. Then in 1958, Frank
+Rosenblatt implemented the first probabilistic perceptron model for image
+recognition, which learned from previous iterations. If you are familiar with
+machine learning, you can already see sort of primitive versions of deep
+learning and reinforcement learning emerge from this genealogy.
+
+The groundwork of cybernetics was developed in the Macy Conferences, which were
+held between 1946 and 1953, and were chaired by McCulloch, though by many
+accounts, Wiener was the dominant talker in these events. Wiener coined the term
+"Cybernetics" from the Greek kybernḗtēs!!!Also the origin of Kubernetes!!!
+meaning "helmsman" in the book mentioned earlier "Cybernetics: Or Control and
+Communication in the Animal and the Machine" which became a bestseller. It's
+largely because of this book that Wiener became the front man of Cybernetics.
+But wait, *what exactly even is cybernetics?* It is difficult to relay precisely
+what cybernetics was (or is) because it's by definition an intersectional study;
+though I think maybe some cyberneticists would object to the "intersectional"
+labeling: in their view, the study is a unified theory which should be seen as
+the superset rather than the subset. Cybernetics hoped to be a unification of
+biology, information theory, probability, psychology, sociology, and
+engineering. There's an air of postwar scientific bravado to their ideas and
+it's frankly a little reminiscent of the rocket science cults from around the
+same time.!!!James C. Scott named this approach "High Modernism" in his
+excellent book "Seeing Like a State", I've also heard it called "Cold War
+Rationality" which comes from "How Reason Almost Lost its Mind". That said, the
+thread of social engineering spans back to pre-war German thinking, namely
+Hermann Schmidt, but I don't think I could neatly talk about this in the
+least.!!! 
+
+Later John McCarthy, due to what seems to be dissatisfaction with the direction
+of the field of Cybernetics, helped organize the "Dartmouth Summer Research
+Project on Artificial Intelligence" in 1956. This workshop is often traced as
+the genesis of artificial intelligence as a field. Importantly, the name
+"Artificial Intelligence" *is not* cybernetics. In the 1988 edition of the
+"Annals of the History of Computing", McCarthy would explain that the name was
+chosen to specifically distance the workshop from Cybernetics (and
+interchangeably, to distance him from Wiener). This idea of AI was similar to
+Hoare's vision in a way, and has been retroactively labeled "symbolic AI" or
+"Good Ol' Fashioned AI". The cornerstone of this line of thinking was
+a rule-based paradigm, where a system could take in input, represent it through
+a calculus, symbolically manipulate it, and return an answer. Sound familiar?
+
+Marvin Minsky and Seymour Papert, the former of whom was an organizer of the
+Dartmouth summer workshop, published "Perceptrons: An Introduction to
+Computational Geometry" in 1969. The book demonstrated some limitations of the
+perceptron and is now credited as freezing research on neural networks.  
+
+McCarthy's strain would become the orthodoxy of AI research for the next 15 or
+so years until the first AI winter that is dated to the early 1970s, with DARPA
+cutting budget allocated to AI research in the US from 1969 to 1974 and the
+Lighthill Report from the United Kingdom in 1973, which reported that this
+approach was only really suitable for toy problems with no real application to
+real problems. Research in this area would continue though, with resurgence and
+the promise of "expert systems" which could give an answer in a specific domain
+about specific questions with data supplied by a human, but was cut down to size
+once again in 1987 when the business community found that the technology
+overpromised and underdelivered, and the expert systems were more or less
+abandoned. It is perhaps here that AI, separate from computer science, had its
+very own, softer sort of Leibnizian Disappointment. This is not to say that this
+line of research produced no results. From this lineage we got Lisp, garbage
+collection, SAT solvers, theorem provers, etc. The outputs of symbolic AI were
+*sublated* back into CS. To you or me, a rules checker hardly constitutes AI,
+but at the time it certainly was.
+
+Finally, and only some 4000 words later, we arrive at the state of the art in
+machine learning, with Rosenblatt's stochastic vision realized at last. In 1982,
+Paul Werbos applied a known algorithm for automatic differentiation to
+multilayered perceptrons (MLPs), allowing for a more general learning procedure.
+At around 2012, hardware advanced enough to accommodate the computational
+intractability that AI researchers faced in the past.!!!It could be argued that
+the success of deep learning can in some part be attributed to how accidentally
+accommodating the GPU architecture was to the deep learning workload. In this
+way it's possible that the current cutting edge of AI just sort of stumbled into
+an architecture that works well on the machines that we have, and that there are
+better method/hardware datums. I'm personally skeptical of that, but then again
+I'm not getting [$75 million of funding now am
+I](https://finance.yahoo.com/technology/ai/articles/extropic-signs-75-million-letter-163200858.html)!!!
+Coupled with the proliferation of the internet, data could be accessed and
+processed at a much grander scale than before. It was at this point that machine
+learning techniques could be applied for real use cases and on a wider scale
+than the one-offs and toy problems that they were relegated to before. However,
+this is in tension with Hoare's and McCarthy's approach.
+
 ## An Interpretation
+
+Neural networks are programs which induce behaviors no one wrote out explicitly.
+Hoare was able to verify a program against what it was meant to do, contingent
+on being able to say what it was supposed to do to begin with. Now, programs are
+able to answer questions where it is difficult to say what "as intended" even
+means!!!Relevant [XKCD](https://xkcd.com/1425/)!!!. There's a Faustian bargain
+to using a neural network: one receives a powerful daemon capable of answering
+very general and difficult questions to embed into their machine, but trades the
+ability to explain why the machine gives the answer it does. To continue this
+tenuous metaphor, interpretability is the dissection of this daemon.
+
+Due to recency, the history of interpretability is much more magmatic, and
+should likely be relegated into its own piece entirely. "Mechanistic
+interpretability" was coined by Chris Olah, then at OpenAI but now a co-founder
+of Anthropic, in a footnote to "Zoom In: An Introduction to Circuits", which was
+published in 2020 in Distill. To explain what the field and term mean, we draw
+on Naomi Saphra and Sarah Wiegreffe's 2024 paper "Mechanistic?": in its most
+general, mechanistic interpretability can be understood as the body of research
+around internal mechanisms of AI architectures. To be more specific about the
+technical meaning of the research, mechanistic interpretability stresses the
+study of causal mechanisms in a model, how functions inside the model transform
+some causes into some effects, and importantly, *why* they transform cause to
+effect in that manner.
+[According](https://x.com/ch402/status/1817722410843644069) to Olah, he
+introduced the term to distance his research from earlier attempts at
+interpretability in computer vision !!!Specifically, saliency maps, which turned
+out to be less useful than anticipated!!!. 
+
+So what was Olah's and Distill's approach? Cyberneticists sought to understand
+their field by very literally claiming that the machines they constructed were
+representative of the actual neuroscience; Olah makes a similar connection by
+way of metaphor. In the same way that modern biology was born from testable
+claims regarding cells and the process of biology, Olah introduces three
+testable claims regarding features and the neural network: 
+
+> Three Speculative Claims about Neural Networks 
+> * **Claim 1: Features.** Features are the fundamental unit of neural networks.
+>   They correspond to directions. These features can be rigorously studied and
+>   understood. 
+> * **Claim 2: Circuits.** Features are connected by weights, forming circuits.
+>   These circuits can also be rigorously studied and understood. 
+> * **Claim 3: Universality.** Analogous features and circuits form across
+>   models and tasks.
+
+Stripping the technical language from the claims, the first and second claim
+introduce the notion that within the pile of linear algebra that makes up the
+model, there exist mechanisms (features) which link together (circuits) to
+produce the results of the model. The third claim then says that these
+mechanisms show up in similar ways across different models/task combinations.
+Provided these claims are correct in some sense, we would be able to claim that
+we *can* explicitly understand how a neural network comes to its conclusions.
+
+The novel technical components of Olah's and others' work are the tools which
+supposedly allow us to test these claims. A full and technical breakdown of the
+arguments for these tools can be found in both "Zoom In" and in "The Building
+Blocks of Interpretability", though to give you a sense of the methodology,
+we'll explore the eye catching feature visualization argument.
+
+> Authors note: I'm skipping this for now, I think a run down and reproduction
+> of the feature visualization would be good to give the reader a picture of
+> what interpretability is. it should be mentioned that to actually get images
+> that are interpretable, there needs to be pretty heavy regularization applied
+> to the learning step.
+
+While this is all well and good, and one can plausibly make out a dog's eye or
+a curve in the above examples, we might still be sceptical that these tools mean
+what Olah argues they mean. At every point in this process, the choices made are
+not unique. You end up with an explanation for what a neuron is doing that is
+feasible, but which is not canonical in any particular way. This is fine though,
+since in Olah's view "features do not need to be flawless detectors for it to be
+useful for us to think about them as such". Features and circuits are the
+"useful fictions" that infinitesimals were to Leibniz. Olah does not need to
+understand the neural network in the same way that Hoare could understand his
+program, he only wishes to understand the neural network in so far as it can be
+useful to understand it. How much you trust an explanation of neural network
+behavior based on circuits and features depends on how well it stands to the
+empirical evidence and how useful it is as an explanation. Olah puts it best
+that "perhaps circuits could act as a kind of epistemic foundation for
+interpretability". The natural sciences could never have the expectation that
+the objects it studies were legible or understandable inherently in the way CS
+did, Olah proposes that ML researchers adopt that same self understanding. The
+Lebnizian picture of a program which you understand through capital R Reason
+gives way to a program you must understand empirically by testing falsifiable
+claims. Olah gives the technical reading of understanding in AI, "we do not
+understand AI in the same way we did not understand the cell, further, as we
+understand the cell now, we will understand AI in the future". However, this
+pragmatic approach sits anxiously next to the earlier claim that these mechanics
+can be rigorously studied and understood. The article slides between claim 1's
+epistemological promise of rigor and the pragmatic science the article ends
+with. The method changes towards the empirical while the promise remains tacitly
+epistemological. I'm not taking pot shots at a six year old paper in a subject
+where literature is outdated within the quarter, Olah did not make a mistake as
+much as this slide being a natural result of a field where the methodology
+outpaced the vocabulary.
+
+At this point, drawing the parallels between mathematics and computer science to
+interpretability, we would expect a Kantian break which forces the field of
+interpretability to work in a more Hegalian capacity. Unlike Godel's and
+Turing's results however, there is no *one* distinct and dramatic theorem which.
+This is, again, likely due to the magmatic quality of the history of
+interpretability. The strongest example of the Kantian break in interpretability
+is the thread in "Toy Models of Superposition" both published by Anthropic.
+
 
 
 
