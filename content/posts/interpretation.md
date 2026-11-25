@@ -494,13 +494,37 @@ outpaced the vocabulary.
 
 At this point, drawing the parallels between mathematics and computer science to
 interpretability, we would expect a Kantian break which forces the field of
-interpretability to work in a more Hegalian capacity. Unlike Godel's and
-Turing's results however, there is no *one* distinct and dramatic theorem which.
-This is, again, likely due to the magmatic quality of the history of
-interpretability. The strongest example of the Kantian break in interpretability
-is the thread in "Toy Models of Superposition" both published by Anthropic.
+interpretability to work in a more Hegalian register. Unlike Godel's and
+Turing's results however, there is no *one* distinct and dramatic theorem which
+shakes up the field. This is again likely due to the magmatic quality of the
+history of interpretability. The results in "Toy Models of Superposition"
+published by Anthropic present a series of smaller, softer kinds of breaks.
 
+Olah's claim that features can be rigorously understood is complicated by the
+fact that certain neurons feature *polysemantic* behavior, that is, some
+neuron's activations possess *mulitple meanings*. A famous and somewhat
+contentious example of this is the car-cat neuron, which Olah brought up in
+"Zoom In", in a computer vision model which activates equally strongly on cars
+and cats. This alone is not necessarily problematic, since even if one neuron
+has multiple meanings, we can still plausibly discern those meanings and
+understand them. 
 
+> Authors note: just a picture of the cat car feature visualization here
+
+Much more philosophically problematic is how such polysemanticity
+(theoretically) emerges, superposition. The concept of superposition proposes
+that dense networks, one where every individual neuron in one layer connects to
+every other neuron in the next, are approximations of a much larger sparse
+network where every neuron is only connected to a few others. In this way, the
+expressive power of a dense network is from its ability to represent more
+features than they have dimensions. If this is true, *features do not live in
+the neurons*. Features, just out of reach, need to be inferred and approximated
+from the model weights, which are the only things we can actually have in hand.
+We still *can* approximate these features though, and the paper supplies us with
+a few strategies towards that. Further, in "Towards Monosemanticity", anthropic
+introduced an tool towards making such an approximation called a sparse
+autoencoder (often abbreviated as SAE). The SAE represents a Copernican Turn
+faithful to Kant, 
 
 
 [halting]: https://doi.org/10.1016/j.jlamp.2021.100687
