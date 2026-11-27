@@ -459,7 +459,7 @@ we'll explore the eye catching feature visualization argument.
 > of the feature visualization would be good to give the reader a picture of
 > what interpretability is. it should be mentioned that to actually get images
 > that are interpretable, there needs to be pretty heavy regularization applied
-> to the learning step.
+> to the learning step. OTOH, this might be too long :/
 
 While this is all well and good, and one can plausibly make out a dog's eye or
 a curve in the above examples, we might still be sceptical that these tools mean
@@ -512,19 +512,90 @@ understand them.
 > Authors note: just a picture of the cat car feature visualization here
 
 Much more philosophically problematic is how such polysemanticity
-(theoretically) emerges, superposition. The concept of superposition proposes
-that dense networks, one where every individual neuron in one layer connects to
-every other neuron in the next, are approximations of a much larger sparse
-network where every neuron is only connected to a few others. In this way, the
-expressive power of a dense network is from its ability to represent more
-features than they have dimensions. If this is true, *features do not live in
-the neurons*. Features, just out of reach, need to be inferred and approximated
-from the model weights, which are the only things we can actually have in hand.
-We still *can* approximate these features though, and the paper supplies us with
-a few strategies towards that. Further, in "Towards Monosemanticity", anthropic
-introduced an tool towards making such an approximation called a sparse
-autoencoder (often abbreviated as SAE). The SAE represents a Copernican Turn
-faithful to Kant, 
+(theoretically) emerges, superposition. The concept of superposition, which is
+outlined and investigated in smaller models in "Toy Models of
+Superposition", proposes that dense networks, where every individual neuron
+in one layer connects to every other neuron in the next, are approximations of
+a much larger sparse network where every neuron is only connected to a few
+others. The sparse network is more intuitively interpretable, since each output
+can be traced back to a particular circuit through the network, how a network
+computes an output is readily understandable. When the sparse network is
+compressed into the dense network, this intuition is lost but we get a much more
+computationally feasible network. In this way, the expressive power of a dense
+network is from its ability to represent more features than they have
+dimensions. If this is true, *features do not live in the neurons*. Features,
+just out of reach, need to be inferred and approximated from the model weights,
+which are the only things we can actually have in hand. 
+
+We still *can* approximate these features though, in "Towards Monosemanticity",
+anthropic introduced a tool towards making such an approximation called a sparse
+autoencoder, often abbreviated as SAE. The SAE attempts to decompose the
+activations of the network into a sparse combination of features (that is,
+a combination where most features do not contribute to the overall
+decomposition). An example, slightly fabricated for expediency, to make this
+idea concrete is a token "Bridge" in the sentence "The Golden Gate Bridge is
+a suspension bridge in San Francisco." The SAE would find a decomposition:
+
+$$ \text{Bridge} \approx  \sum f_i(\text{Bridge})d_i = \approx 8.1 \times
+\text{[Golden Gate Bridge]} + 2.0 \times \text{[famous landmarks]} +
+\dots$$
+
+Each $d_i$ is a human understandable feature or "dictionary item", and $f_i$ is
+a weight the SAE learns, through a similar process of machine learning to the
+model itself. There are millions such features, and $f_i$ is sparse in the sense
+that it assigns a weight of $0$ to the vast vast majority of them. Importantly,
+these features are language independent, so if the above sentence was translated
+into Mandarin, the same $d_i$ would light up. Additionally, when the activation
+corresponding to $\text{Bridge}$ was manually turned up, the concept of bridge
+began to leak into everything the model produced, which establishes that, in
+some sense, the direction that the SAE learns does meaningfully correspond to
+$\text{Bridge}$ in some way. This establishes a causality. While these
+invariants are encouraging, the SAE is not invariant to the dictionary size,
+which we choose ahead of time. The SAE, being a learned thinking machine in and
+of itself, suffers from the same challenge as the language model itself since
+with larger dictionaries will represent dictionary features in increasingly
+finer resolution. That is to say, while the directions the SAE finds are not
+arbitrary, as is demonstrated by turning up the $\text{Bridge}$ activation, they
+are not *unique*. The SAE represents a Copernican Turn faithful to Kant. Where
+Kant said that reality conforms to our cognition, the SAE says that the features
+conform to the dictionary.
+
+In this capacity, using SAE's to understand language models serves as
+a sublation as well. The "feature" is preserved as a meaningful direction in the
+activation space of the network, but was changed to a non-unique approximation,
+rather than a true understandable representation. Abolished entirely was using
+a single neuron to determine a feature. From the sublation of the SAE several
+contradictions come up, such as the feature splitting and invariance to size
+that mentioned earlier, as well as other tensions, such as "dark matter" which
+is activity that the dictionary cannot attach a feature to. Following the
+dialectic, these tensions are sublated in follow up studies "Circuit Tracing"
+and "On the Biology of Large Language Models". 
+
+> Author's Note: A brief description of I think Circuit Tracing follows. Just as
+much as necessary to show the sublation, it's a long article
+
+## Conclusion
+
+> Author's Note: Writing out the parallels explicitly and where it breaks. The
+> punchline is that, while we might seek to understand interpretability as
+> a normal science, it functions and acts much more as a phenomenology. How much
+> does the dialectic ever complete is the tricky part. So far, history has not
+> ended, and I am prone to say that this dialectic is not something we can
+> complete in a satisfactory manner, the best we can do is spiral towards it.
+> Importantly, I'm not saying that we'll never be able to use the results of
+> interpretability towards a better form of AI, but I also do not think this is
+> a completable notion. A TL;DR, maybe.
+
+## Nick's Objection 
+
+> Author's note: Nick's "Neural Networks Are Already Clean" demonstrates
+a similar sliding back and forth that Olah does. What he basically argues for is
+that we spiral in a dialectical way, Liv Gorton explains some problems with his
+post. The point being that when one the main guys is saying "We already
+understand neural networks", and in a parenthetical "if what you mean by
+understand is this this and this" shows that the work of interpretability is of
+sublating previous models into the next and rubbing up against the rough edges
+of it's contradictions.
 
 
 [halting]: https://doi.org/10.1016/j.jlamp.2021.100687
