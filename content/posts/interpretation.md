@@ -88,9 +88,11 @@ contradiction the object undergoes *Aufhebung*. The verb *aufheben* is one of
 those fun self-contradictory German words which means to
 abolish/preserve/overcome/lift up, English translators settled on "sublate".
 Many words have been written on it. The immanent method points towards an
-"Absolute", a final destination that we can arrive at via the method. If Hegal
-believed that this completion ever happens is a bit more 
-
+"Absolute", which he referred to as the result together with it's becoming. The
+Absolute is not so much a point in time where the dialectics end as it is
+a comprehension of the whole. How the absolute interacts history is contentious
+and still an open question to some extent. For our purposes however, there is no
+completeness to emperical sciences.
 
 Although presented chronologically, no approach entirely deprecates the last,
 and depending on who you are talking to, maybe not at all.
