@@ -78,17 +78,6 @@ like a systematized understanding of nature, but that we must understand that
 this system is not something that can be manifested and held in hand with
 finality. 
 
->   Authors note: I'm not sure I actually need the next sentence. The original
->   argument was that sparse autoencoders represent an approach where the neural
->   network serves a similar tripartite role to reason. I currently think that
->   SAE's represent the copernican turn much more closely, then Towards
->   monosemanticity get closer to a hegalian sublation.
-
->   Another concept which we should make clear now is that Kant considered
->   reason as being the object which critiques itself: reason, to him, is
->   defendant, plaintiff and judge. Reason must play all three roles because
->   reason can overreach when we apply it beyond where experience can check it. 
-
 Some years later Georg Wilhelm Friedrich Hegel publishes a lot of famously
 uninterpretable texts in large part responding to Kant. We pause to extract from
 him the immanent method, and vulgarize the method slightly. The immanent method
@@ -98,7 +87,9 @@ contradictions within it. For Hegel, the contradiction is productive. Through
 contradiction the object undergoes *Aufhebung*. The verb *aufheben* is one of
 those fun self-contradictory German words which means to
 abolish/preserve/overcome/lift up, English translators settled on "sublate".
-Many words have been written on it. 
+Many words have been written on it. The immanent method points towards an
+"Absolute", a final destination that we can arrive at via the method. If Hegal
+believed that this completion ever happens is a bit more 
 
 
 Although presented chronologically, no approach entirely deprecates the last,
@@ -422,7 +413,7 @@ some causes into some effects, and importantly, *why* they transform cause to
 effect in that manner.
 [According](https://x.com/ch402/status/1817722410843644069) to Olah, he
 introduced the term to distance his research from earlier attempts at
-interpretability in computer vision !!!Specifically, saliency maps, which turned
+interpretability in computer vision!!!Specifically, saliency maps, which turned
 out to be less useful than anticipated!!!. 
 
 So what was Olah's and Distill's approach? Cyberneticists sought to understand
@@ -462,7 +453,7 @@ we'll explore the eye catching feature visualization argument.
 > to the learning step. OTOH, this might be too long :/
 
 While this is all well and good, and one can plausibly make out a dog's eye or
-a curve in the above examples, we might still be sceptical that these tools mean
+a curve in the above examples, we might still be skeptical that these tools mean
 what Olah argues they mean. At every point in this process, the choices made are
 not unique. You end up with an explanation for what a neuron is doing that is
 feasible, but which is not canonical in any particular way. This is fine though,
@@ -476,35 +467,35 @@ behavior based on circuits and features depends on how well it stands to the
 empirical evidence and how useful it is as an explanation. Olah puts it best
 that "perhaps circuits could act as a kind of epistemic foundation for
 interpretability". The natural sciences could never have the expectation that
-the objects it studies were legible or understandable inherently in the way CS
-did, Olah proposes that ML researchers adopt that same self understanding. The
-Lebnizian picture of a program which you understand through capital R Reason
+the objects they study were legible or understandable inherently in the way CS
+did; Olah proposes that ML researchers adopt that same self understanding. The
+Leibnizian picture of a program which you understand through capital R Reason
 gives way to a program you must understand empirically by testing falsifiable
-claims. Olah gives the technical reading of understanding in AI, "we do not
-understand AI in the same way we did not understand the cell, further, as we
-understand the cell now, we will understand AI in the future". However, this
+claims. Olah's position amounts to the technical reading of understanding in AI:
+we do not understand AI in the same way we did not understand the cell, and as
+we understand the cell now, we will understand AI in the future. However, this
 pragmatic approach sits anxiously next to the earlier claim that these mechanics
 can be rigorously studied and understood. The article slides between claim 1's
 epistemological promise of rigor and the pragmatic science the article ends
 with. The method changes towards the empirical while the promise remains tacitly
-epistemological. I'm not taking pot shots at a six year old paper in a subject
-where literature is outdated within the quarter, Olah did not make a mistake as
-much as this slide being a natural result of a field where the methodology
-outpaced the vocabulary.
+epistemological. I'm not taking pot shots at a six-year-old paper in a subject
+where literature is outdated within the quarter; Olah did not make a mistake so
+much as fall into a slide that is the natural result of a field where the
+methodology outpaced the vocabulary.
 
 At this point, drawing the parallels between mathematics and computer science to
 interpretability, we would expect a Kantian break which forces the field of
-interpretability to work in a more Hegalian register. Unlike Godel's and
+interpretability to work in a more Hegelian register. Unlike Gödel's and
 Turing's results however, there is no *one* distinct and dramatic theorem which
 shakes up the field. This is again likely due to the magmatic quality of the
-history of interpretability. The results in "Toy Models of Superposition"
-published by Anthropic present a series of smaller, softer kinds of breaks.
+history of interpretability. Beginning with "Toy Models of Superposition",
+published by Anthropic, a series of smaller, softer kinds of breaks emerges.
 
 Olah's claim that features can be rigorously understood is complicated by the
 fact that certain neurons feature *polysemantic* behavior, that is, some
-neuron's activations possess *mulitple meanings*. A famous and somewhat
+neurons' activations possess *multiple meanings*. A famous and somewhat
 contentious example of this is the car-cat neuron, which Olah brought up in
-"Zoom In", in a computer vision model which activates equally strongly on cars
+"Zoom In", in a computer vision model which responds to both cars
 and cats. This alone is not necessarily problematic, since even if one neuron
 has multiple meanings, we can still plausibly discern those meanings and
 understand them. 
@@ -512,67 +503,110 @@ understand them.
 > Authors note: just a picture of the cat car feature visualization here
 
 Much more philosophically problematic is how such polysemanticity
-(theoretically) emerges, superposition. The concept of superposition, which is
+(theoretically) emerges: superposition. The concept of superposition, which is
 outlined and investigated in smaller models in "Toy Models of
 Superposition", proposes that dense networks, where every individual neuron
 in one layer connects to every other neuron in the next, are approximations of
-a much larger sparse network where every neuron is only connected to a few
-others. The sparse network is more intuitively interpretable, since each output
+a much larger sparse network where each neuron represents a single, rarely
+active feature. The sparse network is more intuitively interpretable, since each output
 can be traced back to a particular circuit through the network, how a network
 computes an output is readily understandable. When the sparse network is
 compressed into the dense network, this intuition is lost but we get a much more
 computationally feasible network. In this way, the expressive power of a dense
-network is from its ability to represent more features than they have
-dimensions. If this is true, *features do not live in the neurons*. Features,
-just out of reach, need to be inferred and approximated from the model weights,
-which are the only things we can actually have in hand. 
+network is from its ability to represent more features than it has
+dimensions. If this is true, *features do not live in the neurons*.
+Superposition implies that features are just out of reach and need to be
+inferred from the model's activations, which are the only things we can actually
+have in hand. 
 
-We still *can* approximate these features though, in "Towards Monosemanticity",
-anthropic introduced a tool towards making such an approximation called a sparse
-autoencoder, often abbreviated as SAE. The SAE attempts to decompose the
+We still *can* approximate these features though. In "Towards Monosemanticity",
+Anthropic popularized a tool towards making such an approximation called a sparse
+autoencoder, often abbreviated as SAE, and scaled it up in the follow-up
+"Scaling Monosemanticity", from which the examples below are drawn. The SAE attempts to decompose the
 activations of the network into a sparse combination of features (that is,
 a combination where most features do not contribute to the overall
 decomposition). An example, slightly fabricated for expediency, to make this
 idea concrete is a token "Bridge" in the sentence "The Golden Gate Bridge is
 a suspension bridge in San Francisco." The SAE would find a decomposition:
 
-$$ \text{Bridge} \approx  \sum f_i(\text{Bridge})d_i = \approx 8.1 \times
+$$ \text{Bridge} \approx  \sum f_i(\text{Bridge})d_i \approx 8.1 \times
 \text{[Golden Gate Bridge]} + 2.0 \times \text{[famous landmarks]} +
 \dots$$
 
-Each $d_i$ is a human understandable feature or "dictionary item", and $f_i$ is
-a weight the SAE learns, through a similar process of machine learning to the
-model itself. There are millions such features, and $f_i$ is sparse in the sense
-that it assigns a weight of $0$ to the vast vast majority of them. Importantly,
-these features are language independent, so if the above sentence was translated
-into Mandarin, the same $d_i$ would light up. Additionally, when the activation
-corresponding to $\text{Bridge}$ was manually turned up, the concept of bridge
+Each $d_i$ is a learned direction, often human understandable, called a feature
+or "dictionary item", and $f_i$ is the activation the SAE's encoder computes; both
+are learned through a similar process of machine learning to the model itself. There are millions such features, and $f_i$ is sparse in the sense
+that it is $0$ for the vast vast majority of them. Importantly,
+many of these features are multilingual, so if the above sentence was translated
+into Mandarin, the same $d_i$ would light up. Additionally, when the Golden Gate
+Bridge feature was manually turned up, the Golden Gate Bridge
 began to leak into everything the model produced, which establishes that, in
 some sense, the direction that the SAE learns does meaningfully correspond to
-$\text{Bridge}$ in some way. This establishes a causality. While these
+the Golden Gate Bridge in some way. This establishes a causality. While these
 invariants are encouraging, the SAE is not invariant to the dictionary size,
 which we choose ahead of time. The SAE, being a learned thinking machine in and
-of itself, suffers from the same challenge as the language model itself since
-with larger dictionaries will represent dictionary features in increasingly
-finer resolution. That is to say, while the directions the SAE finds are not
-arbitrary, as is demonstrated by turning up the $\text{Bridge}$ activation, they
-are not *unique*. The SAE represents a Copernican Turn faithful to Kant. Where
-Kant said that reality conforms to our cognition, the SAE says that the features
-conform to the dictionary.
+of itself, suffers from the same challenge as the language model itself, since
+larger dictionaries represent features in increasingly finer resolution. That is to say, while the directions the SAE finds are not
+arbitrary, as is demonstrated by turning up the Golden Gate Bridge feature, they
+are not *unique*. The SAE inherits the Copernican Turn. Where Kant said that
+reality conforms to our cognition, the SAE says that the features conform to the
+dictionary.
 
-In this capacity, using SAE's to understand language models serves as
+In this capacity, using SAEs to understand language models serves as
 a sublation as well. The "feature" is preserved as a meaningful direction in the
 activation space of the network, but was changed to a non-unique approximation,
 rather than a true understandable representation. Abolished entirely was using
 a single neuron to determine a feature. From the sublation of the SAE several
-contradictions come up, such as the feature splitting and invariance to size
-that mentioned earlier, as well as other tensions, such as "dark matter" which
+contradictions come up, such as the feature splitting and dependence on size
+mentioned earlier, as well as other tensions, such as "dark matter" which
 is activity that the dictionary cannot attach a feature to. Following the
-dialectic, these tensions are sublated in follow up studies "Circuit Tracing"
-and "On the Biology of Large Language Models". 
+dialectic, the tensions in this method are sublated in the follow up study,
+"Circuit Tracing". Here, a much sparser model called the cross-layer transcoder
+(CLT) learns to stand in for the model's MLP layers. For intuition's sake,
+think of this part as the wiring between fuzzy language concepts. The CLT is
+specifically trained to be very sparse, so attribution becomes a matter of
+interpreting the connections that light up the most. Then, using the sparser CLT
+in place of the MLPs, we can inspect the "local" or per prompt behavior of the
+model; this allows us to connect together the computation graph. Whereas the
+SAE focuses in on how activations decompose into features, this approach
+interprets features by way of their relations to other features and the final
+outputs. Some of the limitations of the SAE are preserved, for example, the
+results of the CLT are still covariant to its size, in the same way that the
+features of the SAE depend on the dictionary size. However, this methodology
+abolishes the notion of the feature as an isolated unit and
+rather allows us to think of features more appropriately as parts of larger
+compositions that start with the input tokens and end with the next output. We
+give up the universal dictionary the SAE builds for the local per-prompt
+circuits. 
 
-> Author's Note: A brief description of I think Circuit Tracing follows. Just as
-much as necessary to show the sublation, it's a long article
+Superposition suggests the existence of a true, massively high dimensional,
+sparse network underlying the dense one. The field, instead of chasing after
+this true sparse representation, moves towards tools that are far more
+practical. Dictionary sizes for SAEs are tuned towards convenience and graph
+attributions give up the universal dictionary for the per prompt model. While
+the true sparse model might, in some vague sense, exist, it's not what we're
+looking for.
+
+Interpretability researchers are often fond of the biology framing, and for good
+reason. The object they study is grown (trained) instead of being designed, the
+fundamental vision of Wiener's cybernetics is realized in this capacity. In
+parallel, not in opposition, to this analogy I argue that the development of the
+tools of interpretability follows a similar track to the way objects are studied
+in mathematics, where there is a back and forth tension between the object you
+are studying and the gauge you study it with. In the way that mathematics
+answers questions about abstract objects by continuously creating new metaphors
+to see the object and sublating one metaphor into the next, interpretability
+attempts to gauge the internals of language models by continuously casting the
+weights and activations of the models into human understandable spaces. While
+the object a biologist studies may change in name and taxonomy with their
+microscope, the object is always just the one thing, and it lives in a petri
+dish. On their face, weights and activations are just as reified as the cell only
+they live in a GPU instead. But what interpretability actually studies, the
+features, circuits, and *meanings* exist only inside human defined
+dictionaries. Interpretability finds that the object it studies *changes
+fundamentally* depending on the microscope, as in mathematics where choosing
+definitions and problems *is* the knowledge, the *representation is all there
+is*.
 
 ## Conclusion
 
